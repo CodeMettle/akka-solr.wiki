@@ -1,0 +1,1 @@
+Why is the issues page disabled in this repository?
